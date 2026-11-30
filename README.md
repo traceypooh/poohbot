@@ -2,7 +2,6 @@
 tracey pooh's site & blog, static site generated
 
 - https://traceypooh.com
-- https://poohbot.com
 
 
 ## top tip: `<figcaption>` needs a blank line after it
