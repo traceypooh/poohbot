@@ -451,7 +451,7 @@ a.image.featured img[src*="#top30"] {
     color: #ddd;
     background-color: #222;
   }
-  h1, h2, h3, h4, h5, h6,
+  h1, h2, h3, h4, h5, h6, .nav-title,
   .pagination a,
   .asciiover pre,
   #comment-form input,
@@ -489,6 +489,7 @@ body.lite h3,
 body.lite h4,
 body.lite h5,
 body.lite h6,
+body.lite .nav-title,
 body.lite .pagination a,
 body.lite .asciiover pre,
 body.lite #comment-form input,
