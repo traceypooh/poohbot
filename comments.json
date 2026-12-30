@@ -1127,6 +1127,15 @@
 #pl
 #pm
 #pn
+{
+  "path": "2024-07-bike-entire-outer-cape-provincetown-challenge-with-twin",
+  "body": "60 miles across Eastham, Wellfleet, Truro, and Provincetown on dirt/sand paths is an awesome ride—kudos to your twin for powering through on a tricky knee! Cutting both a 90-second supercut and a 6-minute edit is the best way to share long gravel rides. One thing we ran into benchmarking fast trail and coastal action-cam clips is how scrub-pine needles and sand spray starve low-bitrate H.264 streams (or `.LRV` Wi-Fi previews) into macroblock mush unless you pull the full microSD `.MP4` or run a temporal pass instead of unsharp halos. (Disclosure: I work on VideoEnhancer — we just published our [action-cam & travel clip rescue benchmark](https://videoenhancer.app/blog/rescue-blurry-travel-action-cam-drone-clips-to-4k) testing those outdoor bitrate and motion limits).",
+  "date": "2026-12-30T12:26:25.299Z",
+  "id": "3ab431a0-044c-11f2-983c-d17767934726",
+  "name": "Junwei",
+  "website": "https://videoenhancer.app",
+  "identity": "0d9b7dc28f700c7e4b4abd2711b31d04"
+},
 #po
 #pp
 #pq
